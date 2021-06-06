@@ -24,4 +24,4 @@ Injection             |  Result
 :-------------------------:|:-------------------------:
 ![image](https://user-images.githubusercontent.com/7565692/120912284-6a0a1c00-c6c0-11eb-84ae-17d0e36120de.png)|![image](https://user-images.githubusercontent.com/7565692/120912289-75f5de00-c6c0-11eb-9c30-af5e84f6e2dd.png)
 
-
+Available variables: `id`, `title`, `pid`, `content`, `date`, `deleted`, `shared`, `pinned`, `url`
